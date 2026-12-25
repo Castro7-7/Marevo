@@ -1,608 +1,427 @@
 {
   "categorias": [
-    {
-      "id": "todos",
-      "nome": "Todos"
-    },
-    {
-      "id": "motivacao",
-      "nome": "Motivação"
-    },
-    {
-      "id": "autoajuda",
-      "nome": "Autoajuda"
-    },
-    {
-      "id": "psicologia",
-      "nome": "Psicologia"
-    },
-    {
-      "id": "manipulacao",
-      "nome": "Manipulação"
-    },
-    {
-      "id": "poder",
-      "nome": "Poder"
-    },
-    {
-      "id": "estrategia",
-      "nome": "Estratégia"
-    },
-    {
-      "id": "comportamento-humano",
-      "nome": "Comportamento Humano"
-    },
-    {
-      "id": "financas",
-      "nome": "Finanças"
-    },
-    {
-      "id": "produtividade",
-      "nome": "Produtividade"
-    },
-    {
-      "id": "seguranca",
-      "nome": "Segurança da Informação"
-    },
-    {
-      "id": "habilidades-criativas",
-      "nome": "Habilidades Criativas"
-    },
-    {
-      "id": "programacao",
-      "nome": "Programação"
-    },
-    {
-      "id": "marketing",
-      "nome": "Marketing"
-    },
-    {
-      "id": "vendas",
-      "nome": "Vendas"
-    },
-    {
-      "id": "renda-extra",
-      "nome": "Renda Extra"
-    }
+    {"id": "todos", "nome": "todos"},
+    {"id": "motivacao", "nome": "Motivação"},
+    {"id": "autoajuda", "nome": "Autoajuda"},
+    {"id": "psicologia", "nome": "Psicologia"},
+    {"id": "manipulacao", "nome": "Manipulação"},
+    {"id": "poder", "nome": "Poder"},
+    {"id": "estrategia", "nome": "Estratégia"},
+    {"id": "comportamento-humano", "nome": "Comportamento Humano"},
+    {"id": "financas", "nome": "Finanças"},
+    {"id": "produtividade", "nome": "Produtividade"},
+    {"id": "seguranca", "nome": "Segurança da Informação"},
+    {"id": "habilidades-criativas", "nome": "Habilidades Criativas"},
+    {"id": "programacao", "nome": "Programação"}
   ],
+
   "livros": [
     {
       "id": "afiliado-pro-escala",
       "titulo": "Afiliado Pro: Do Zero à Escala – O Guia Definitivo 2026",
       "autor": "MAREVO Digital",
       "descricao": "Aprenda a vender na Shopee e Amazon sem precisar aparecer. Um método validado focado em vídeos virais, escolha de produtos de alta conversão e escala automática via WhatsApp.",
-      "imagem": "livros/img/afiliado-pro-escala.svg",
+      "imagem": "livros/img/afiliado-pro-escala.png",
       "alt": "Capa do curso Afiliado Pro: Do Zero à Escala - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/afiliados.html",
-      "categorias": [
-        "marketing",
-        "vendas",
-        "renda-extra",
-        "estrategia"
-      ]
+      "categorias": ["marketing", "vendas", "renda-extra", "estrategia"]
     },
     {
       "id": "trabalho-focado",
       "titulo": "Trabalho Focado – Como Ter Sucesso em um Mundo Distraído",
       "autor": "Cal Newport",
       "descricao": "Em um mundo dominado por distrações, Cal Newport mostra como desenvolver foco profundo para produzir mais, aprender melhor e se destacar profissionalmente. Um guia prático de alta performance para quem busca resultados reais.",
-      "imagem": "livros/img/trabalho-focado.svg",
+      "imagem": "livros/img/trabalho-focado.png",
       "alt": "Capa do livro Trabalho Focado de Cal Newport - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/ag97e9w_719137",
-      "categorias": [
-        "produtividade",
-        "motivacao",
-        "estrategia"
-      ]
+      "categorias": ["produtividade", "motivacao", "estrategia"]
     },
     {
       "id": "java-como-programar-10-edicao",
       "titulo": "Java: Como Programar – 10ª Edição",
       "autor": "Paul Deitel, Harvey Deitel",
       "descricao": "Uma das maiores referências mundiais em programação. Este livro ensina Java do básico ao avançado, abordando lógica, orientação a objetos, boas práticas e aplicações reais usadas no mercado profissional.",
-      "imagem": "livros/img/java-cm-programar.svg",
+      "imagem": "livros/img/java-cm-programar.png",
       "alt": "Capa do livro Java Como Programar - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/36dkr8n_719141",
-      "categorias": [
-        "programacao",
-        "habilidades-criativas"
-      ]
+      "categorias": ["programacao", "habilidades-criativas"]
     },
     {
       "id": "estoicismo-arte-de-ser-inabalavel",
       "titulo": "Estoicismo – A Arte de Ser Inabalável",
       "autor": "Luiz Mário Moraes",
       "descricao": "Aprenda a controlar emoções, lidar com pressão e manter a mente firme em qualquer situação. Um guia moderno sobre estoicismo aplicado à vida real, focado em disciplina, autocontrole e força mental.",
-      "imagem": "livros/img/Estoicismo-A-Arte-de-Ser-Inabalavel.svg",
+      "imagem": "livros/img/Estoicismo-A-Arte-de-Ser-Inabalavel.png",
       "alt": "Capa do livro Estoicismo A Arte de Ser Inabalável - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/srac9ix_719145",
-      "categorias": [
-        "autoajuda",
-        "psicologia",
-        "comportamento-humano"
-      ]
+      "categorias": ["autoajuda", "psicologia", "comportamento-humano"]
     },
     {
       "id": "como-criar-um-novo-eu",
       "titulo": "Como Criar Um Novo Eu",
       "autor": "Joe Dispenza",
       "descricao": "Joe Dispenza une neurociência e desenvolvimento pessoal para ensinar como quebrar padrões mentais limitantes e criar uma nova versão de si mesmo. Um guia prático para mudar pensamentos, emoções e resultados.",
-      "imagem": "livros/img/como-criar-um-novo-eu.svg",
+      "imagem": "livros/img/como-criar-um-novo-eu.png",
       "alt": "Capa do livro Como Criar Um Novo Eu de Joe Dispenza - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/3avowj2_691522",
-      "categorias": [
-        "autoajuda",
-        "motivacao",
-        "comportamento-humano"
-      ]
+      "categorias": ["autoajuda", "motivacao", "comportamento-humano"]
     },
     {
       "id": "o-poder-do-agora",
       "titulo": "O Poder do Agora",
       "autor": "Eckhart Tolle",
       "descricao": "Um clássico sobre consciência e presença. Eckhart Tolle mostra como viver no momento presente, reduzir ansiedade e alcançar clareza mental e equilíbrio emocional.",
-      "imagem": "livros/img/o-poder-do-agora.svg",
+      "imagem": "livros/img/o-poder-do-agora.png",
       "alt": "Capa do livro O Poder do Agora de Eckhart Tolle - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/3djowhw_691528",
-      "categorias": [
-        "autoajuda",
-        "motivacao",
-        "psicologia"
-      ]
+      "categorias": ["autoajuda", "motivacao", "psicologia"]
     },
     {
       "id": "hackers-expostos-7",
       "titulo": "Hackers Expostos 7",
       "autor": "Stuart McClure, Joel Scambray, George Kurtz",
       "descricao": "Referência mundial em segurança da informação, este livro revela técnicas reais usadas por hackers e apresenta soluções práticas para proteger redes, sistemas e dados.",
-      "imagem": "livros/img/hackers-expostos-7-segredos.svg",
+      "imagem": "livros/img/hackers-expostos-7-segredos.png",
       "alt": "Capa do livro Hackers Expostos 7 - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/56rpnji_691533",
-      "categorias": [
-        "seguranca"
-      ]
+      "categorias": ["seguranca"]
     },
     {
       "id": "a-arte-da-guerra",
       "titulo": "A Arte da Guerra",
-      "autor": "Sun Tzu",
+      "autor": "Nicolau Maquiavel",
       "descricao": "Um clássico sobre estratégia, poder e tomada de decisões. Seus ensinamentos ultrapassam o campo militar e são amplamente aplicados em negócios, liderança e vida pessoal.",
-      "imagem": "livros/img/a-arte-da-guerra.svg",
-      "alt": "Capa do livro A Arte da Guerra de Sun Tzu - MAREVO",
+      "imagem": "livros/img/a-arte-da-guerra.png",
+      "alt": "Capa do livro A Arte da Guerra de Maquiavel - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/397erwz_691537",
-      "categorias": [
-        "estrategia",
-        "poder"
-      ]
+      "categorias": ["estrategia", "poder"]
     },
     {
       "id": "o-poder-do-subconsciente",
       "titulo": "O Poder do Subconsciente",
       "autor": "Joseph Murphy",
       "descricao": "Descubra como utilizar o subconsciente para mudar hábitos, crenças e alcançar sucesso pessoal e profissional. Um dos maiores clássicos do desenvolvimento pessoal.",
-      "imagem": "livros/img/o-poder-do-subconsciente.svg",
+      "imagem": "livros/img/o-poder-do-subconsciente.png",
       "alt": "Capa do livro O Poder do Subconsciente - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/jrybjjo_691541",
-      "categorias": [
-        "autoajuda",
-        "motivacao",
-        "psicologia"
-      ]
+      "categorias": ["autoajuda", "motivacao", "psicologia"]
     },
     {
       "id": "curso-completo-de-desenho-vol-1",
       "titulo": "Curso Completo de Desenho (Vol. 01 de 06)",
       "autor": "Mozart Couto",
       "descricao": "Curso prático e didático para aprender desenho do zero. Este volume aborda fundamentos essenciais como traço, formas básicas, proporção e construção do desenho.",
-      "imagem": "livros/img/Curso_completo_de_desenho_66.svg",
+      "imagem": "livros/img/Curso_completo_de_desenho_66.png",
       "alt": "Capa do Curso Completo de Desenho Mozart Couto - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/3bcvhbj_691549",
-      "categorias": [
-        "habilidades-criativas",
-        "produtividade"
-      ]
+      "categorias": ["habilidades-criativas", "produtividade"]
     },
     {
       "id": "a-coragem-de-ser-imperfeito",
       "titulo": "A Coragem de Ser Imperfeito",
       "autor": "Brené Brown",
       "descricao": "Brené Brown mostra como aceitar a vulnerabilidade é essencial para viver com mais autenticidade, coragem e conexão. O livro ensina a abandonar a busca pela perfeição e a desenvolver autoestima, resiliência emocional e autoconfiança.",
-      "imagem": "livros/img/a-coragem-de-ser-imperfeito.svg",
+      "imagem": "livros/img/a-coragem-de-ser-imperfeito.png",
       "alt": "Capa do livro A Coragem de Ser Imperfeito - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/3cf2h9z_690491",
-      "categorias": [
-        "autoajuda",
-        "motivacao",
-        "comportamento-humano"
-      ]
+      "categorias": ["autoajuda", "motivacao", "comportamento-humano"]
     },
     {
       "id": "os-arquetipos-e-o-inconsciente-coletivo",
       "titulo": "Os Arquétipos e o Inconsciente Coletivo",
       "autor": "Carl Gustav Jung",
       "descricao": "Obra fundamental da psicologia analítica, onde Jung explica os arquétipos universais e o inconsciente coletivo. Um livro profundo que revela como símbolos, mitos e padrões psicológicos influenciam o comportamento humano.",
-      "imagem": "livros/img/os-arqueotipos-e-o-inconciente-coletivo.svg",
+      "imagem": "livros/img/os-arqueotipos-e-o-inconciente-coletivo.png",
       "alt": "Capa do livro Os Arquétipos de Carl Jung - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/q35etgn_690494",
-      "categorias": [
-        "psicologia",
-        "comportamento-humano"
-      ]
+      "categorias": ["psicologia", "comportamento-humano"]
     },
     {
       "id": "mindset-a-nova-psicologia-do-sucesso",
       "titulo": "Mindset: A Nova Psicologia do Sucesso",
       "autor": "Carol S. Dweck, Ph.D.",
       "descricao": "Carol Dweck apresenta o conceito de mindset fixo e mindset de crescimento, mostrando como a forma de pensar impacta diretamente o sucesso pessoal, acadêmico e profissional. Leitura prática e transformadora.",
-      "imagem": "livros/img/a-nova-piscologia-do-sucesso.svg",
+      "imagem": "livros/img/a-nova-piscologia-do-sucesso.png",
       "alt": "Capa do livro Mindset de Carol Dweck - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/n897ryz_690497",
-      "categorias": [
-        "autoajuda",
-        "motivacao",
-        "produtividade"
-      ]
+      "categorias": ["autoajuda", "motivacao", "produtividade"]
     },
     {
       "id": "trabalhe-4-horas-por-semana",
       "titulo": "Trabalhe 4 Horas por Semana",
       "autor": "Timothy Ferriss",
       "descricao": "Timothy Ferriss ensina como automatizar renda, otimizar o tempo e fugir do modelo tradicional de trabalho. Um guia prático sobre produtividade, negócios digitais e liberdade financeira.",
-      "imagem": "livros/img/trabalhe-4-horas-por-semana.svg",
+      "imagem": "livros/img/trabalhe-4-horas-por-semana.png",
       "alt": "Capa do livro Trabalhe 4 Horas por Semana - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/336yj5v_690504",
-      "categorias": [
-        "financas",
-        "produtividade",
-        "estrategia"
-      ]
+      "categorias": ["financas", "produtividade", "estrategia"]
     },
     {
       "id": "quem-pensa-enriquece",
       "titulo": "Quem Pensa Enriquece",
       "autor": "Napoleon Hill",
       "descricao": "Napoleon Hill revela os princípios fundamentais que moldam a mentalidade milionária — disciplina, foco, propósito e ação. Um clássico obrigatório para quem busca evolução financeira e pessoal.",
-      "imagem": "livros/img/quem-pensa-enriquece.svg",
+      "imagem": "livros/img/quem-pensa-enriquece.png",
       "alt": "Capa do livro Quem Pensa Enriquece - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/eyurph7_682485",
-      "categorias": [
-        "financas",
-        "motivacao",
-        "autoajuda"
-      ]
+      "categorias": ["financas", "motivacao", "autoajuda"]
     },
     {
       "id": "as-armas-da-persuasao",
       "titulo": "As Armas da Persuasão",
       "autor": "Robert B. Cialdini",
       "descricao": "O maior estudo sobre influência e comportamento humano. Cialdini explica os 6 gatilhos psicológicos usados em vendas, comunicação e persuasão no dia a dia.",
-      "imagem": "livros/img/as-armas-da-persuasao.svg",
+      "imagem": "livros/img/as-armas-da-persuasao.png",
       "alt": "Capa do livro As Armas da Persuasão de Robert Cialdini - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/3dy4bpr_682491",
-      "categorias": [
-        "psicologia",
-        "manipulacao",
-        "comportamento-humano",
-        "estrategia"
-      ]
+      "categorias": ["psicologia", "manipulacao", "comportamento-humano", "estrategia"]
     },
     {
       "id": "essencialismo",
       "titulo": "Essencialismo – A Disciplina da Busca por Menos",
       "autor": "Greg McKeown",
       "descricao": "Um guia direto para eliminar o excesso, concentrar energia no que realmente importa e alcançar mais com menos esforço. Produtividade real e intencional.",
-      "imagem": "livros/img/essencialismo-greg.svg",
+      "imagem": "livros/img/essencialismo-greg.png",
       "alt": "Capa do livro Essencialismo de Greg McKeown - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/q9ygz7n_682498",
-      "categorias": [
-        "produtividade",
-        "autoajuda",
-        "motivacao"
-      ]
+      "categorias": ["produtividade", "autoajuda", "motivacao"]
     },
     {
       "id": "rapido-e-devagar",
       "titulo": "Rápido e Devagar: Duas Formas de Pensar",
       "autor": "Daniel Kahneman",
       "descricao": "Kahneman mostra como nosso cérebro toma decisões através de dois sistemas: um rápido e intuitivo, outro lento e analítico. Essencial para entender erros mentais, vieses e escolhas.",
-      "imagem": "livros/img/rapido-e-devagar.svg",
+      "imagem": "livros/img/rapido-e-devagar.png",
       "alt": "Capa do livro Rápido e Devagar de Daniel Kahneman - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/nesdr8w_682502",
-      "categorias": [
-        "psicologia",
-        "comportamento-humano",
-        "estrategia"
-      ]
+      "categorias": ["psicologia", "comportamento-humano", "estrategia"]
     },
     {
       "id": "como-falar-em-publico",
       "titulo": "Como Falar em Público e Encantar as Pessoas",
       "autor": "Dale Carnegie",
       "descricao": "Um manual prático para dominar comunicação, oratória e influência. Aprenda a falar com confiança, clareza e impacto em qualquer situação.",
-      "imagem": "livros/img/como-falar-em-publico.svg",
+      "imagem": "livros/img/como-falar-em-publico.png",
       "alt": "Capa do livro Como Falar em Público de Dale Carnegie - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/3cucpd4_682508",
-      "categorias": [
-        "motivacao",
-        "autoajuda",
-        "poder"
-      ]
+      "categorias": ["motivacao", "autoajuda", "poder"]
     },
     {
       "id": "a-arte-de-enganar",
       "titulo": "A Arte de Enganar",
-      "autor": [
-        "Kevin D. Mitnick",
-        "William L. Simon"
-      ],
+      "autor": ["Kevin D. Mitnick", "William L. Simon"],
       "descricao": "Kevin Mitnick revela como hackers exploram o fator humano para invadir sistemas. Um alerta poderoso sobre engenharia social e proteção digital.",
-      "imagem": "livros/img/a-arte-de-enganar.svg",
+      "imagem": "livros/img/a-arte-de-enganar.png",
       "alt": "Capa do livro A Arte de Enganar de Kevin Mitnick - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/p4c7v4a_682517",
-      "categorias": [
-        "seguranca",
-        "manipulacao",
-        "estrategia"
-      ]
+      "categorias": ["seguranca", "manipulacao", "estrategia"]
     },
     {
       "id": "segredo-mente-milionaria",
       "titulo": "O Segredo da Mente Milionária",
       "autor": "T. Harv Eker",
       "descricao": "T. Harv Eker explica como crenças financeiras moldam seu destino e como reprogramar sua mente para riqueza, disciplina, abundância e crescimento real.",
-      "imagem": "livros/img/os-segredos-da-mente-milionaria.svg",
+      "imagem": "livros/img/os-segredos-da-mente-milionaria.png",
       "alt": "Capa do livro O Segredo da Mente Milionária - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/wut6cmg_672989",
-      "categorias": [
-        "financas",
-        "autoajuda",
-        "motivacao"
-      ]
+      "categorias": ["financas", "autoajuda", "motivacao"]
     },
     {
       "id": "mais-esperto-diabo",
       "titulo": "Mais Esperto que o Diabo",
       "autor": "Napoleon Hill",
       "descricao": "Napoleon Hill revela como o medo, a dúvida e a procrastinação controlam sua vida — e como escapar desse ciclo assumindo o comando da própria mente.",
-      "imagem": "livros/img/mais-esperto-que-o-diabo.svg",
+      "imagem": "livros/img/mais-esperto-que-o-diabo.png",
       "alt": "Capa do livro Mais Esperto que o Diabo - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/33dt2rg_672985",
-      "categorias": [
-        "autoajuda",
-        "motivacao",
-        "poder"
-      ]
+      "categorias": ["autoajuda", "motivacao", "poder"]
     },
     {
       "id": "poder-habito",
       "titulo": "O Poder do Hábito",
       "autor": "Charles Duhigg",
       "descricao": "Um guia profundo sobre como hábitos se formam e como transformá-los para mudar sua vida pessoal, profissional e mental.",
-      "imagem": "livros/img/o-poder-do-habito.svg",
+      "imagem": "livros/img/o-poder-do-habito.png",
       "alt": "Capa do livro O Poder do Hábito de Charles Duhigg - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/j8zprei_672974",
-      "categorias": [
-        "autoajuda",
-        "psicologia",
-        "comportamento-humano"
-      ]
+      "categorias": ["autoajuda", "psicologia", "comportamento-humano"]
     },
     {
       "id": "sutilligar",
       "titulo": "A Sutil Arte de Ligar o F*da-se",
       "autor": "Mark Manson",
       "descricao": "Uma estratégia inusitada para uma vida melhor, escrita por Mark Manson. Um guia direto para focar no que realmente importa.",
-      "imagem": "livros/img/a-sutil-arte-de-ligar-o-fodase.svg",
+      "imagem": "livros/img/a-sutil-arte-de-ligar-o-fodase.png",
       "alt": "Capa do livro A Sutil Arte de Ligar o Foda-se - MAREVO",
       "loading": "lazy",
       "arquivo": "https://pay.cakto.com.br/38v4kua_672156",
-      "categorias": [
-        "autoajuda"
-      ]
+      "categorias": ["autoajuda"]
     },
     {
       "id": "invisivel",
       "titulo": "Liberte-se do inimigo invisível",
       "autor": "Baseado em Napoleon Hill",
       "descricao": "Baseado em “Mais Esperto que o Diabo”, este livro ajuda a identificar obstáculos invisíveis e liberar seu potencial.",
-      "imagem": "livros/img/invisivel.svg",
+      "imagem": "livros/img/invisivel.png",
       "alt": "Capa do livro Liberte-se do Inimigo Invisível - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/Liberte-se do inimigo invisível.html",
-      "categorias": [
-        "autoajuda"
-      ]
+      "categorias": ["autoajuda"]
     },
     {
       "id": "potencial",
       "titulo": "Destravando Seu Potencial",
       "autor": "Autor Desconhecido",
       "descricao": "Um guia prático para desbloquear sua mente e alcançar seus objetivos.",
-      "imagem": "livros/img/potencial.svg",
+      "imagem": "livros/img/potencial.png",
       "alt": "Capa do livro Destravando Seu Potencial - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/destravando.html",
-      "categorias": [
-        "motivacao"
-      ]
+      "categorias": ["motivacao"]
     },
     {
       "id": "48leis",
       "titulo": "48 Leis do Poder",
       "autor": "Robert Greene",
       "descricao": "Domine as regras do poder e influencie pessoas de forma estratégica.",
-      "imagem": "livros/img/48.svg",
+      "imagem": "livros/img/48.png",
       "alt": "Capa do livro 48 Leis do Poder de Robert Greene - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/48-leis-do-poder.html",
-      "categorias": [
-        "poder",
-        "estrategia"
-      ]
+      "categorias": ["poder", "estrategia"]
     },
     {
       "id": "fbi",
       "titulo": "Manual de Persuasão do FBI",
       "autor": "Autor Desconhecido",
       "descricao": "Aprenda técnicas de persuasão utilizadas por agentes do FBI para influenciar decisões e conduzir entrevistas.",
-      "imagem": "livros/img/fbi.svg",
+      "imagem": "livros/img/fbi.png",
       "alt": "Capa do livro Manual de Persuasão do FBI - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/fbi.html",
-      "categorias": [
-        "psicologia",
-        "manipulacao"
-      ]
+      "categorias": ["psicologia", "manipulacao"]
     },
     {
       "id": "influenciar-pessoas",
       "titulo": "Como Fazer Amigos e Influenciar Pessoas",
       "autor": "Dale Carnegie",
       "descricao": "Estratégias comprovadas para conquistar amizades verdadeiras, fortalecer conexões e influenciar pessoas de forma positiva.",
-      "imagem": "livros/img/influenciar-pessoas.svg",
+      "imagem": "livros/img/influenciar-pessoas.png",
       "alt": "Capa do livro Como Fazer Amigos e Influenciar Pessoas - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/influenciar-pessoas.html",
-      "categorias": [
-        "autoajuda",
-        "comportamento-humano"
-      ]
+      "categorias": ["autoajuda", "comportamento-humano"]
     },
     {
       "id": "poder-manipulacao",
       "titulo": "Poder & Manipulação",
       "autor": "Jacob Petry",
       "descricao": "Técnicas avançadas de persuasão, manipulação psicológica e influência estratégica.",
-      "imagem": "livros/img/poder-manipulaçao.svg",
+      "imagem": "livros/img/poder-manipulaçao.png",
       "alt": "Capa do livro Poder e Manipulação de Jacob Petry - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/Poder-Manipulação.html",
-      "categorias": [
-        "poder",
-        "manipulacao"
-      ]
+      "categorias": ["poder", "manipulacao"]
     },
     {
       "id": "engenharia-social",
       "titulo": "Engenharia Social",
       "autor": "Jacob Petry",
       "descricao": "Como influenciar pessoas de forma ética e evitar ser manipulado através de técnicas de engenharia social.",
-      "imagem": "livros/img/engenharia-social.svg",
+      "imagem": "livros/img/engenharia-social.png",
       "alt": "Capa do livro Engenharia Social - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/engenharia-social.html",
-      "categorias": [
-        "manipulacao",
-        "psicologia"
-      ]
+      "categorias": ["manipulacao", "psicologia"]
     },
     {
       "id": "manipulacao-oculta",
       "titulo": "Manipulação Oculta",
       "autor": "Autor Desconhecido",
       "descricao": "Técnicas secretas de manipulação e persuasão, com foco em psicologia e percepção.",
-      "imagem": "livros/img/manipulaçao-oculta.svg",
+      "imagem": "livros/img/manipulaçao-oculta.png",
       "alt": "Capa do livro Manipulação Oculta - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/manipulacao-oculta.html",
-      "categorias": [
-        "manipulacao",
-        "psicologia"
-      ]
+      "categorias": ["manipulacao", "psicologia"]
     },
     {
       "id": "seducao-maquiavelica",
       "titulo": "Sedução Maquiavélica",
       "autor": "Autor Desconhecido",
       "descricao": "A arte da sedução e hipnose psicológica com estratégias sofisticadas e dark.",
-      "imagem": "livros/img/seduçao-maquiavelica.svg",
+      "imagem": "livros/img/seduçao-maquiavelica.png",
       "alt": "Capa do livro Sedução Maquiavélica - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/seducao-maquiavelica.html",
-      "categorias": [
-        "estrategia",
-        "manipulacao"
-      ]
+      "categorias": ["estrategia", "manipulacao"]
     },
     {
       "id": "o-que-todo-corpo-fala",
       "titulo": "O Que Todo Corpo Fala",
       "autor": "Joe Navarro",
       "descricao": "Aprenda a decodificar a linguagem corporal, identificar emoções ocultas e dominar a comunicação não verbal.",
-      "imagem": "livros/img/oque-todo-corpo-fala.svg",
+      "imagem": "livros/img/oque-todo-corpo-fala.png",
       "alt": "Capa do livro O Que Todo Corpo Fala de Joe Navarro - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/oque-todo-corpo-fala.html",
-      "categorias": [
-        "comportamento-humano",
-        "psicologia"
-      ]
+      "categorias": ["comportamento-humano", "psicologia"]
     },
     {
       "id": "como-convencer-alguem-em-90-segundos",
       "titulo": "Como Convencer Alguém em 90 Segundos",
       "autor": "Nicholas Boothman",
       "descricao": "Técnicas rápidas para conquistar empatia, confiança e influência logo nos primeiros segundos.",
-      "imagem": "livros/img/como-convencer-alguem-90-seg.svg",
+      "imagem": "livros/img/como-convencer-alguem-90-seg.png",
       "alt": "Capa do livro Como Convencer Alguém em 90 Segundos - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/como-convencer-90-seg.html",
-      "categorias": [
-        "manipulacao",
-        "comportamento-humano"
-      ]
+      "categorias": ["manipulacao", "comportamento-humano"]
     },
     {
       "id": "a-arte-de-ler-mentes",
       "titulo": "A Arte de Ler Mentes",
       "autor": "Henrik Fexeus",
       "descricao": "Interprete gestos, expressões e microreações para entender o que as pessoas realmente pensam.",
-      "imagem": "livros/img/a-arte-de-ler-mentes.svg",
+      "imagem": "livros/img/a-arte-de-ler-mentes.png",
       "alt": "Capa do livro A Arte de Ler Mentes - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/arte-de-ler-mentes.html",
-      "categorias": [
-        "manipulacao",
-        "comportamento-humano"
-      ]
+      "categorias": ["manipulacao", "comportamento-humano"]
     },
     {
       "id": "o-homem-mais-rico-da-babilonia",
       "titulo": "O Homem Mais Rico da Babilônia",
       "autor": "George S. Clason",
       "descricao": "Princípios atemporais de riqueza e prosperidade através de lições práticas.",
-      "imagem": "livros/img/babilonia.svg",
+      "imagem": "livros/img/babilonia.png",
       "alt": "Capa do livro O Homem Mais Rico da Babilônia - MAREVO",
       "loading": "lazy",
       "arquivo": "livros/babilonia.html",
-      "categorias": [
-        "financas",
-        "autoajuda",
-        "estrategia"
-      ]
+      "categorias": ["financas", "autoajuda", "estrategia"]
     }
   ]
 }
