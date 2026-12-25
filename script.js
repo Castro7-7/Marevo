@@ -20,6 +20,12 @@
   
  
   
+  // Timeout de segurança: nunca ficar preso na tela de carregamento
+  setTimeout(() => {
+    timeoutReached = true;
+    hideLoaderIfReady();
+  }, 5000);
+
   // Aguardar todas as imagens carregarem
   window.addEventListener('load', () => {
     imagesReady = true;
@@ -47,9 +53,27 @@
     appId: "1:19441912897:web:e0a5ecde56a25657db0ac0",
     measurementId: "G-1FPNRPMM9R"
   };
-  firebase.initializeApp(firebaseConfig);
-  const db = firebase.database();
-  const auth = firebase.auth();
+  let db, auth;
+  try {
+    firebase.initializeApp(firebaseConfig);
+    db = firebase.database();
+    auth = firebase.auth();
+  } catch (e) {
+    // CDN do Firebase fora do ar: site abre mesmo assim, sem contadores
+    console.warn('Firebase indisponível, seguindo sem contadores:', e);
+    const snapVazio = { val: () => null, exists: () => false, forEach: () => {} };
+    const refVazio = () => ({
+      once: (ev, cb) => { if (cb) cb(snapVazio); return Promise.resolve(snapVazio); },
+      on: () => {},
+      set: () => Promise.resolve(),
+      update: () => Promise.resolve(),
+      transaction: () => Promise.resolve(),
+      orderByChild: () => refVazio(),
+      limitToLast: () => refVazio()
+    });
+    db = { ref: () => refVazio() };
+    auth = {};
+  }
   
   // Marca Firebase como pronto
   firebaseInitialized = true;
@@ -1273,11 +1297,13 @@ document.addEventListener('click', (e) => {
 
       // quando imagens do conteúdo carregarem, marcar imagesReady e esconder loader
       await waitImagesLoaded();
-      window.imagesReady = true;
+      imagesReady = true;
       if (typeof window.hideLoaderIfReady === 'function') window.hideLoaderIfReady();
 
     } catch (err) {
       console.error("Erro ao carregar conteudo.json:", err);
+      timeoutReached = true;
+      hideLoaderIfReady();
     }
   }
 
